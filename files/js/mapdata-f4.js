@@ -101,7 +101,7 @@ $(document).on("loadMapdata", function () {
 		}, {
 			coords: [[-4.390,-43.066]],
 			label: $.t("+1 Charisma Bobblehead"),
-			popup: $.t('Parsons State Insane Aslyum. (<a href="http://localhost/fallout4map.de/w/index.html#4/-61.59/-74.66/m=-55.9,-68.247">get the Quest The Secret of Cabot House from </a> go get in) - On Jack Cabots office desk, close to elevator, administration area.')
+			popup: $.t('Parsons State Insane Aslyum. (<a href="#4/-61.59/-74.66/m=-55.9,-68.247">get the Quest The Secret of Cabot House from </a> go get in) - On Jack Cabots office desk, close to elevator, administration area.')
 		}, {
 			coords: [[-15.708,-33.750]],
 			label: $.t("Sneak Bobblehead"),
@@ -318,7 +318,7 @@ $(document).on("loadMapdata", function () {
 		}, {
 		coords: [[-64.755,-100.67]],
 		label: $.t("Chestnut Hillock Reservoir - Here Kitty, Kitty"),
-		 popup: $.t('Side Quest Location - you need to have visited <a href="http://fallout4map.de/w/index.html#5/-64.216/-89.495/w=-64.737,-100.195&m=-65.257,-107.139">Vault 81</a> already')
+		 popup: $.t('Side Quest Location - you need to have visited <a href="#5/-64.216/-89.495/w=-64.737,-100.195&m=-65.257,-107.139">Vault 81</a> already')
 		},{
 		coords: [[-17.015,-47.769]],
 		label: $.t("The Slog"),
